@@ -1,0 +1,26 @@
+﻿# Dependencias
+node_modules/
+
+# Arquivos compilados e cache
+target/
+dist/
+.angular/
+out-tsc/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+
+# Backups do banco
+*.backup
+*.dump
