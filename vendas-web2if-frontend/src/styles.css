@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+:root { font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; color: #182332; background: #f4f6f8; }
+body { margin: 0; }
+header { background: white; border-bottom: 1px solid #dce3e9; }
+header .p-toolbar { max-width: 1260px; margin: auto; border: none; border-radius: 0; padding: 1rem 1.5rem; }
+.brand { display: flex; align-items: center; gap: .8rem; }
+.brand-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: #047857; color: white; font-size: 1.3rem; }
+.brand strong { display: block; font-size: 1.05rem; }
+.brand small { display: block; color: #64748b; font-size: .76rem; }
+nav { display: flex; gap: .5rem; }
+nav a { color: #475569; text-decoration: none; padding: .65rem .9rem; border-radius: 7px; font-weight: 600; font-size: .9rem; }
+nav a.active { color: #047857; background: #e7f6ef; }
+main { max-width: 1260px; margin: auto; padding: 2rem 1.5rem; min-height: 80vh; }
+footer { text-align: center; color: #64748b; font-size: .8rem; padding: 1.5rem; }
+.page-heading, .panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.page-heading { margin-bottom: 1.5rem; }
+.eyebrow { font-size: .72rem; font-weight: 750; letter-spacing: .12em; color: #047857; }
+h1 { font-size: 2rem; margin: .25rem 0; letter-spacing: -.035em; }
+h2 { font-size: 1.1rem; margin: 0 0 .35rem; }
+p { margin: .25rem 0; color: #64748b; font-size: .9rem; }
+.actions { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.stat, .panel { background: white; border: 1px solid #dfe5eb; border-radius: 12px; padding: 1.25rem; }
+.stat span { color: #64748b; font-size: .85rem; display: block; }
+.stat strong { display: block; font-size: 1.9rem; margin-top: .4rem; letter-spacing: -.05em; }
+.panel { margin-bottom: 1.25rem; min-width: 0; }
+.panel-heading { margin-bottom: 1rem; }
+.muted { color: #64748b; }
+.block { display: block; margin-top: .25rem; }
+.empty { text-align: center; padding: 2rem !important; color: #64748b; }
+.error { background: #fff1f2; color: #9f1239; padding: 1rem; border-radius: 8px; margin-bottom: 1rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.form { display: grid; gap: .6rem; }
+label { display: block; font-weight: 600; font-size: .86rem; margin-bottom: .25rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.form-grid > div, .sale-form > div { min-width: 0; }
+.form p-inputnumber, .form p-select, .sale-form p-select, .sale-form p-inputnumber { display: flex; width: 100%; }
+.p-inputnumber-input { min-width: 0; width: 100%; }
+.select-row { display: flex; gap: .5rem; }
+.select-row p-select { flex: 1; min-width: 0; }
+.check { display: flex; gap: .6rem; align-items: center; margin: .5rem 0; }
+.check label { margin: 0; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: .6rem; margin-top: 1rem; }
+.sale-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 1.25rem; align-items: start; }
+.sale-form { display: grid; grid-template-columns: minmax(0, 1fr) 120px auto; align-items: end; gap: .65rem; margin-bottom: 1rem; }
+.selection-info { margin-bottom: 1rem; }
+.cart-quantity { width: 72px; }
+.summary-line { display: flex; justify-content: space-between; padding: .6rem 0; color: #475569; font-size: .9rem; }
+.total { border-top: 1px solid #dfe5eb; padding-top: 1rem; margin: 1rem 0; display: flex; flex-direction: column; gap: .4rem; }
+.total span { font-size: .85rem; color: #64748b; }
+.total strong { font-size: 1.85rem; color: #047857; }
+.full-button { width: 100%; margin-bottom: .5rem; }
+.p-datatable-table-container { overflow-x: auto; }
+@media (max-width: 800px) { .sale-grid { grid-template-columns: 1fr; gap: 0; } .stats { gap: .5rem; } main { padding: 1.25rem .8rem; } }
+@media (max-width: 520px) { .stats { grid-template-columns: 1fr; } .sale-form { grid-template-columns: 1fr; } .form-grid { grid-template-columns: 1fr; } header .p-toolbar { gap: .75rem; } }
