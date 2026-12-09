@@ -139,3 +139,21 @@ Em 08/12/2026, no laboratório do IFTM, foram confirmadas a instalação das dep
 ## Autor
 
 **Isaac Nunes** — Análise e Desenvolvimento de Sistemas · IFTM
+
+## Demonstração do sistema
+
+### Listagem de produtos
+![Listagem de produtos](docs/screenshots/produtos.png)
+
+### Cadastro de produtos
+![Cadastro de produtos](docs/screenshots/cadastro-produto.png)
+
+### Cadastro de categorias
+![Cadastro de categorias](docs/screenshots/categorias.png)
+
+### Carrinho de vendas
+![Carrinho de vendas](docs/screenshots/carrinho.png)
+
+### Histórico de vendas
+![Histórico de vendas](docs/screenshots/historico.png)
+
